@@ -23,6 +23,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | Problem | Description |
 |---|---|
 | [Evaluate a Scalar Neuron](https://www.tensortonic.com/problems/autograd-l04-neuron-forward?utm_source=github&utm_medium=community&utm_campaign=solutions) | Evaluate a scalar PyTorch tanh neuron from aligned inputs, weights, and bias using promoted floating-point types. |
+| [Differentiate a Tanh Activation](https://www.tensortonic.com/problems/autograd-l04-tanh-forward-backward?utm_source=github&utm_medium=community&utm_campaign=solutions) | Evaluate scalar tanh and manually combine its local derivative with an upstream gradient. |
 | [Bernoulli Probability Mass Function & Moments](https://www.tensortonic.com/problems/bernoulli-pmf?utm_source=github&utm_medium=community&utm_campaign=solutions) | Compute the Bernoulli probability mass function, expected value, and variance for a valid success probability. |
 | [Binomial Probability Mass Function](https://www.tensortonic.com/problems/binomial-pmf-cdf?utm_source=github&utm_medium=community&utm_campaign=solutions) | Compute binomial probability mass and cumulative probabilities from trial count, success probability, and outcome. |
 | [Implement Cosine Similarity](https://www.tensortonic.com/problems/cosine-similarity?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement cosine similarity from scratch with NumPy. Covers dot products, Euclidean norms and zero-vector handling, with tests in the browser. |
